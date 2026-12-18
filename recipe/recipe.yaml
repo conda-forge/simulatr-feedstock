@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: simulatr
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/simulatr/simulatr-${{ version }}.tar.gz
-  sha256: 7291e4cc1de77a0a2035ac16fba11608614fd0ea310dd898162a059f090f37b2
+  sha256: e57f4e6b49765197406534bdf88284011366e243e57fcbb8a22b31f97285eae3
 
 build:
   number: 0
